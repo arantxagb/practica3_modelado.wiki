@@ -1,0 +1,5 @@
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/1d2ab683-d6f5-45d3-aa2a-a269099391a4)
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/88d99b20-f5d4-4b01-b6aa-2b100baeca0b)
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/d66f71f3-16bb-4dfe-928c-98fa361d13ac)
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/37a46de5-1c5e-4578-a0f9-7200929cb381)
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/4d857fbc-8fc2-4b38-9b5a-70e6744240e3)
