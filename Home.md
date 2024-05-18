@@ -54,7 +54,7 @@ La cámara estará ubicada en la parte frontal del robot y proporcionará inform
 
 Aquí podemos ver la cámara funcionando (no he conseguido la parte dos así que podemos ver que el robot no está en su mejor momento)
 
-EJEMPLOS DE NUESTRO ROBOT (POR COLOCAR)
+## EJEMPLOS DE NUESTRO ROBOT (POR COLOCAR)
 
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/1d2ab683-d6f5-45d3-aa2a-a269099391a4)
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/88d99b20-f5d4-4b01-b6aa-2b100baeca0b)
