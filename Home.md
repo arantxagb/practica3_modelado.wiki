@@ -3,3 +3,34 @@
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/d66f71f3-16bb-4dfe-928c-98fa361d13ac)
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/37a46de5-1c5e-4578-a0f9-7200929cb381)
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/4d857fbc-8fc2-4b38-9b5a-70e6744240e3)
+
+# Introducción al Modelado y Simulación de Robots con ROS2
+
+En el ámbito de la robótica, es esencial la capacidad de modelar y simular robots con precisión. En esta entrada de blog, presentaremos la última práctica de la asignatura, centrada en la configuración y simulación de un modelo de robot utilizando ROS2. Este ejercicio da continuidad a la segunda práctica, en la que diseñamos un modelo en Blender, ahora adaptándo éste para su integración y operatividad en el entorno ROS2.
+
+El objetivo principal de esta práctica es asegurar la correcta configuración del modelo del robot, garantizando su compatibilidad con los estándares REP-103 y REP-105. Este proceso incluye la integración de componentes críticos como un sensor IMU ubicado en el centro del robot, una cámara frontal posicionada en la parte delantera y una cámara adicional montada en el eslabón final del manipulador. Al concluir la práctica, desarrollamos un paquete de ROS denominado "prct3_mod", que contiene un modelo URDF (Unified Robot Description Format) completamente funcional y apto para aplicaciones robóticas complejas.
+
+## REP-103 y REP-105: Estándares para la Descripción y Modelado de Robots
+
+### REP-103: Unidades de Medida
+
+El REP-103 (Robot Enhancement Proposal 103) establece las unidades estándar para medir diferentes parámetros en la robótica dentro del ecosistema ROS. Este estándar asegura la coherencia y compatibilidad entre diferentes componentes y sistemas. Algunas de las unidades establecidas por REP-103 incluyen:
+
+- La representación de las unidades se hace en SI.
+- La convención del sistema de coordenadas debe cumplir la regla de la mano derecha.
+- Los sistemas de referencia de las plataformas móviles deben ser:
+    - *X*: adelante.
+    - *Y*: izquierda.
+    - *Z*: arriba.
+- Los sistemas cartográficos de corto alcance en ENU y de largo alcance en NED.
+
+Para más información, puedes consultar el enlace oficial de REP-103: https://www.ros.org/reps/rep-0103.html
+
+### REP-105: Convenciones de Coordenadas
+
+El REP-105 define las convenciones para los sistemas de coordenadas utilizados en la descripción de robots. Estas convenciones son esenciales para asegurar que todos los componentes y sistemas interpreten las posiciones y orientaciones de manera coherente. Los puntos clave del REP-105 incluyen:
+
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/a0513da0-14ce-4bca-bc83-98e56d8fe509)
+Para obtener más detalles, consulta el enlace oficial de REP-105: https://www.ros.org/reps/rep-0105.html
+
+
