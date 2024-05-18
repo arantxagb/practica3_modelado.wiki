@@ -1,9 +1,3 @@
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/1d2ab683-d6f5-45d3-aa2a-a269099391a4)
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/88d99b20-f5d4-4b01-b6aa-2b100baeca0b)
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/d66f71f3-16bb-4dfe-928c-98fa361d13ac)
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/37a46de5-1c5e-4578-a0f9-7200929cb381)
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/4d857fbc-8fc2-4b38-9b5a-70e6744240e3)
-
 # Introducción al Modelado y Simulación de Robots con ROS2
 
 En el ámbito de la robótica, es esencial la capacidad de modelar y simular robots con precisión. En esta entrada de blog, presentaremos la última práctica de la asignatura, centrada en la configuración y simulación de un modelo de robot utilizando ROS2. Este ejercicio da continuidad a la segunda práctica, en la que diseñamos un modelo en Blender, ahora adaptándo éste para su integración y operatividad en el entorno ROS2.
@@ -26,12 +20,21 @@ El REP-103 (Robot Enhancement Proposal 103) establece las unidades estándar par
 
 Para más información, puedes consultar el enlace oficial de REP-103: https://www.ros.org/reps/rep-0103.html
 
+Aquí podemos ver como hemos colocado nuestro base_footprint para que cumpla con el REP-103:
+
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/37a46de5-1c5e-4578-a0f9-7200929cb381)
+
 ### REP-105: Convenciones de Coordenadas
 
 El REP-105 define las convenciones para los sistemas de coordenadas utilizados en la descripción de robots. Estas convenciones son esenciales para asegurar que todos los componentes y sistemas interpreten las posiciones y orientaciones de manera coherente. Los puntos clave del REP-105 incluyen:
 
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/a0513da0-14ce-4bca-bc83-98e56d8fe509)
 Para obtener más detalles, consulta el enlace oficial de REP-105: https://www.ros.org/reps/rep-0105.html
+
+Aquí podemos ver como ha quedado nuestro URDF:
+
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/4d857fbc-8fc2-4b38-9b5a-70e6744240e3)
+
 
 ## Integración de Sensores en un Modelo de Blender
 
@@ -50,4 +53,10 @@ La cámara estará ubicada en la parte frontal del robot y proporcionará inform
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/c7e6e32f-f655-4808-99fb-98e132b5f778)
 
 Aquí podemos ver la cámara funcionando (no he conseguido la parte dos así que podemos ver que el robot no está en su mejor momento)
+
+EJEMPLOS DE NUESTRO ROBOT (POR COLOCAR)
+
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/1d2ab683-d6f5-45d3-aa2a-a269099391a4)
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/88d99b20-f5d4-4b01-b6aa-2b100baeca0b)
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/d66f71f3-16bb-4dfe-928c-98fa361d13ac)
 
