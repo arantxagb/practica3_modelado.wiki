@@ -59,7 +59,8 @@ Aquí podemos ver la cámara funcionando (no he conseguido la parte dos así que
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/24133f26-a030-498d-8e18-5aa7ab008754)
 
 
-## EJEMPLOS DE NUESTRO ROBOT (POR COLOCAR)
+## Robot
+Aquí podemos ver un ejemplo del robot en rviz2 antes de intentar simplificarlo para mejorar su funcionamiento.
 
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/1d2ab683-d6f5-45d3-aa2a-a269099391a4)
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/88d99b20-f5d4-4b01-b6aa-2b100baeca0b)
