@@ -66,3 +66,11 @@ Aquí podemos ver un ejemplo del robot en rviz2 antes de intentar simplificarlo 
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/88d99b20-f5d4-4b01-b6aa-2b100baeca0b)
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/d66f71f3-16bb-4dfe-928c-98fa361d13ac)
 
+# Video explicativo
+
+Ahora pongo el enlace al video que explica la primera parte. Hay un par de ratos que se queda pillado, no sé por qué se ha editado así pero luego el video sigue normal.
+
+https://youtu.be/bBvBeq-IXqg?si=y4cP1KsAU5opCU-O
+
+¡Muchas gracias por llegar hasta aqui!
+
