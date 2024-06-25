@@ -4,6 +4,66 @@ En el ámbito de la robótica, es esencial la capacidad de modelar y simular rob
 
 El objetivo principal de esta práctica es asegurar la correcta configuración del modelo del robot, garantizando su compatibilidad con los estándares REP-103 y REP-105. Este proceso incluye la integración de componentes críticos como un sensor IMU ubicado en el centro del robot, una cámara frontal posicionada en la parte delantera y una cámara adicional montada en el eslabón final del manipulador. Al concluir la práctica, desarrollamos un paquete de ROS denominado "prct3_mod", que contiene un modelo URDF (Unified Robot Description Format) completamente funcional y apto para aplicaciones robóticas complejas.
 
+# PARTE B
+
+## Rosbags
+
+### Floor:
+
+https://urjc-my.sharepoint.com/:f:/r/personal/a_garciab_2021_alumnos_urjc_es/Documents/[floor_bag](https://urjc-my.sharepoint.com/:f:/r/personal/a_garciab_2021_alumnos_urjc_es/Documents/floor_bag?csf=1&web=1&e=U8bFt4)?csf=1&web=1&e=U8bFt4
+
+### Sand:
+
+https://urjc-my.sharepoint.com/:f:/r/personal/a_garciab_2021_alumnos_urjc_es/Documents/[sand_bag](https://urjc-my.sharepoint.com/:f:/r/personal/a_garciab_2021_alumnos_urjc_es/Documents/sand_bag?csf=1&web=1&e=k5txiA)?csf=1&web=1&e=k5txiA
+
+## Trayectorias
+
+### Floor:
+
+[Screencast from 06-25-2024 07:59:38 PM.webm](https://github.com/arantxagb/practica3_modelado/assets/92941311/32e2767b-c34a-4020-88f2-24800f17a9c2)
+
+### Sand:
+
+Como podemos ver a continuación mi robot no funciona bien en el escenario de arena:
+
+[Screencast from 06-25-2024 08:02:11 PM.webm](https://github.com/arantxagb/practica3_modelado/assets/92941311/553d3726-a516-4d31-b67e-c9d94722cfb4)
+
+## Gráficas
+
+Comparativa de la velocidad de las ruedas publicadas en joint_states y los desplazamientos que el controlador cree hacer, publicados en el topic de la odometría. 
+
+### Floor:
+
+No se nota mucho el choque porque, como se ve en el video de trayectorias, no frena prácticamente al robot.
+
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/a484a609-2970-4dd1-bf53-09097359f0d3)
+
+### Sand:
+
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/23bbc426-1594-4655-be6f-c7f5579c4cc7)
+
+Comparativa de las aceleraciones ejercidas por el robot en cada mundo, siendo de especial interés el momento en el cual choca con los cubos. 
+
+### Floor:
+
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/0d36e66f-997c-42a1-a5b3-052c54ff7042)
+
+### Sand:
+
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/58a3b851-aa99-4684-8885-c17dcea2fd82)
+
+Comparativa de las velocidades de las ruedas en los dos escenarios publicadas en joint_states
+
+### Floor:
+
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/5211083b-433b-4c25-9e98-599b366d0782)
+
+### Sand:
+
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/9c917a34-8ae1-4ca3-8135-1a65ed72426c)
+
+# PARTE A
+
 ## REP-103 y REP-105: Estándares para la Descripción y Modelado de Robots
 
 ### REP-103: Unidades de Medida
