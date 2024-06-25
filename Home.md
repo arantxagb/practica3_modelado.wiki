@@ -10,11 +10,11 @@ El objetivo principal de esta práctica es asegurar la correcta configuración d
 
 ### Floor:
 
-https://urjc-my.sharepoint.com/:f:/r/personal/a_garciab_2021_alumnos_urjc_es/Documents/[floor_bag](https://urjc-my.sharepoint.com/:f:/r/personal/a_garciab_2021_alumnos_urjc_es/Documents/floor_bag?csf=1&web=1&e=U8bFt4)?csf=1&web=1&e=U8bFt4
+https://urjc-my.sharepoint.com/:f:/g/personal/a_garciab_2021_alumnos_urjc_es/EiRsh0sydA9ApvUXjYKi3OwBzVT0iY9YbExZ0uqngziv3g?e=lKl1Lk
 
 ### Sand:
 
-https://urjc-my.sharepoint.com/:f:/r/personal/a_garciab_2021_alumnos_urjc_es/Documents/[sand_bag](https://urjc-my.sharepoint.com/:f:/r/personal/a_garciab_2021_alumnos_urjc_es/Documents/sand_bag?csf=1&web=1&e=k5txiA)?csf=1&web=1&e=k5txiA
+https://urjc-my.sharepoint.com/:f:/g/personal/a_garciab_2021_alumnos_urjc_es/EmanxZunvUZKqZizgiys2qoBNYnEp4MzBWRsoy8IQ15WFA?e=fh5q1N
 
 ## Trayectorias
 
