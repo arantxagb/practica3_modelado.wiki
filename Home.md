@@ -80,10 +80,6 @@ El REP-103 (Robot Enhancement Proposal 103) establece las unidades estándar par
 
 Para más información, puedes consultar el enlace oficial de REP-103: https://www.ros.org/reps/rep-0103.html
 
-Aquí podemos ver como hemos colocado nuestro base_footprint para que cumpla con el REP-103:
-
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/37a46de5-1c5e-4578-a0f9-7200929cb381)
-
 ### REP-105: Convenciones de Coordenadas
 
 El REP-105 define las convenciones para los sistemas de coordenadas utilizados en la descripción de robots. Estas convenciones son esenciales para asegurar que todos los componentes y sistemas interpreten las posiciones y orientaciones de manera coherente. Los puntos clave del REP-105 incluyen:
@@ -103,28 +99,11 @@ Para integrar sensores en un modelo de Blender, es necesario realizar modificaci
 ### Sensor IMU
 El sensor IMU (Unidad de Medición Inercial) se colocará en el centro del robot para medir la aceleración del sistema. Un IMU combina acelerómetros y giroscopios para proporcionar información detallada sobre la aceleración lineal y la velocidad angular. Este sensor es crucial para evaluar la dinámica y la estabilidad durante la navegación en diversos entornos.
 
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/b01655ef-6959-4018-bf1c-d58ef9fc32a8)
-
-Aquí podemos ver los datos que nos da el sensor IMU.
-
 ### Cámara
 La cámara estará ubicada en la parte frontal del robot y proporcionará información visual del entorno. Este dispositivo captura imágenes o secuencias de video, lo que facilita tareas como la navegación y el mapeo del entorno.
-
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/c7e6e32f-f655-4808-99fb-98e132b5f778)
-
-Aquí podemos ver la cámara funcionando (no he conseguido la parte dos así que podemos ver que el robot no está en su mejor momento)
-
 ### Código
 
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/24133f26-a030-498d-8e18-5aa7ab008754)
-
-
-## Robot
-Aquí podemos ver un ejemplo del robot en rviz2 antes de intentar simplificarlo para mejorar su funcionamiento.
-
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/1d2ab683-d6f5-45d3-aa2a-a269099391a4)
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/88d99b20-f5d4-4b01-b6aa-2b100baeca0b)
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/d66f71f3-16bb-4dfe-928c-98fa361d13ac)
 
 # Video explicativo
 
