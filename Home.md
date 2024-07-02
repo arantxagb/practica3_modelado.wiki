@@ -89,8 +89,7 @@ Para obtener más detalles, consulta el enlace oficial de REP-105: https://www.r
 
 Aquí podemos ver como ha quedado nuestro URDF:
 
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/4d857fbc-8fc2-4b38-9b5a-70e6744240e3)
-
+![Screenshot from 2024-07-02 21-24-53](https://github.com/arantxagb/practica3_modelado/assets/92941311/15ac9d0d-33a0-4b42-b250-fa0431bbfae3)
 
 ## Integración de Sensores en un Modelo de Blender
 
@@ -103,13 +102,13 @@ El sensor IMU (Unidad de Medición Inercial) se colocará en el centro del robot
 La cámara estará ubicada en la parte frontal del robot y proporcionará información visual del entorno. Este dispositivo captura imágenes o secuencias de video, lo que facilita tareas como la navegación y el mapeo del entorno.
 ### Código
 
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/76c2eb4e-101d-4c12-a1a1-98f980e4aa1e)
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/93ef599e-2670-48c8-a9c8-221511ce679b)
 
 # Video explicativo
 
 Ahora pongo el enlace al video que explica la primera parte. Hay un par de ratos que se queda pillado, no sé por qué se ha editado así pero luego el video sigue normal.
 
-https://youtu.be/bBvBeq-IXqg?si=y4cP1KsAU5opCU-O
+https://youtu.be/Ke1Jw2f7UGY
 
 ¡Muchas gracias por llegar hasta aqui!
 
