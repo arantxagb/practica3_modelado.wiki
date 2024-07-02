@@ -20,6 +20,8 @@ https://urjc-my.sharepoint.com/:f:/g/personal/a_garciab_2021_alumnos_urjc_es/Eo9
 
 ### Floor:
 
+Nuestro robot lleva mucha fuerza por lo tanto el golpe con el bloque casi ni se nota, aunque desvía ligeramente la trayectoria.
+
 [Screencast from 06-25-2024 07:59:38 PM.webm](https://github.com/arantxagb/practica3_modelado/assets/92941311/32e2767b-c34a-4020-88f2-24800f17a9c2)
 
 ### Sand:
