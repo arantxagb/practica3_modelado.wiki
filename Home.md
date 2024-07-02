@@ -103,7 +103,7 @@ El sensor IMU (Unidad de Medición Inercial) se colocará en el centro del robot
 La cámara estará ubicada en la parte frontal del robot y proporcionará información visual del entorno. Este dispositivo captura imágenes o secuencias de video, lo que facilita tareas como la navegación y el mapeo del entorno.
 ### Código
 
-![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/24133f26-a030-498d-8e18-5aa7ab008754)
+![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/76c2eb4e-101d-4c12-a1a1-98f980e4aa1e)
 
 # Video explicativo
 
