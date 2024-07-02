@@ -62,6 +62,10 @@ Comparativa de las velocidades de las ruedas en los dos escenarios publicadas en
 
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/9c917a34-8ae1-4ca3-8135-1a65ed72426c)
 
+# Video explicativo
+
+https://youtu.be/Ke1Jw2f7UGY
+
 # PARTE A
 
 ## REP-103 y REP-105: Estándares para la Descripción y Modelado de Robots
@@ -103,12 +107,6 @@ La cámara estará ubicada en la parte frontal del robot y proporcionará inform
 ### Código
 
 ![image](https://github.com/arantxagb/practica3_modelado/assets/92941311/93ef599e-2670-48c8-a9c8-221511ce679b)
-
-# Video explicativo
-
-Ahora pongo el enlace al video que explica la primera parte. Hay un par de ratos que se queda pillado, no sé por qué se ha editado así pero luego el video sigue normal.
-
-https://youtu.be/Ke1Jw2f7UGY
 
 ¡Muchas gracias por llegar hasta aqui!
 
